@@ -128,7 +128,7 @@ const karte = ([n, titel, text]) => `
   <div class="karte"><h3>${titel} ${n ? issue(n) : ""}</h3><p>${text}</p></div>`;
 
 document.getElementById("phase1").innerHTML = [
-  [10, "Datenimport", "Arigon, MP Feuer, Divera und Excel/CSV mit Feldzuordnung, Vorschau und Probelauf"],
+  [10, "Datenimport", "Import aus anderer Feuerwehr-Verwaltungssoftware und Excel/CSV mit Feldzuordnung, Vorschau und Probelauf"],
   [null, "Sicherheitsprüfung von außen", "Unabhängiger Penetrationstest, bevor Glutnest verkauft wird"],
 ].map(karte).join("");
 
